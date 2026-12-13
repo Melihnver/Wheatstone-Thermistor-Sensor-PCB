@@ -1,0 +1,33 @@
+Altium Designer Pick and Place Locations
+C:\Users\User\Desktop\RBased_Sensor\Project Outputs for RBased_Sensor\Pick Place for RBased_Sensor.txt
+
+========================================================================================================================
+File Design Information:
+
+Date:       13.12.26
+Time:       13:35
+Revision:   Not in VersionControl
+Variant:    No variations
+Units used: mm
+
+Designator Comment       Layer    Footprint        Center-X(mm) Center-Y(mm) Rotation Description                                                         
+U2         MCP6002T-E/SN TopLayer SOIC-SN8_N       151.8920     57.7850      0        None                                                                
+U1         AMS1117-3.3   TopLayer FP-AMS1117-IPC_C 164.4650     65.1510      0        "LDO Voltage Regulators 1A, 3.3V"                                   
+R8         10K           TopLayer RES_0603         150.4950     50.4190      90       "Resistor SMD 0603"                                                 
+R7         10K           TopLayer RES_0603         146.1770     56.3880      90       "Resistor SMD 0603"                                                 
+R6         10K           TopLayer RES_0603         149.7330     53.3400      180      "Resistor SMD 0603"                                                 
+R5         27K           TopLayer RES_0603         153.6700     50.4190      180      "Resistor SMD 0603"                                                 
+R4         10K           TopLayer RES_0603         153.6700     53.5940      180      "Resistor SMD 0603"                                                 
+R3         10K           TopLayer RES_0603         157.6070     52.3240      180      "Resistor SMD 0603"                                                 
+R2         27K           TopLayer RES_0603         157.8610     55.2450      180      "Resistor SMD 0603"                                                 
+R1         1k            TopLayer RES_0603         158.2420     68.3260      0        "Resistor SMD 0603"                                                 
+P1         61300211121   TopLayer 61300211121      157.8610     59.6900      90       "THT Vertical Pin Header WR-PHD, Pitch 2.54 mm, Single Row, 2 pins" 
+J2         Sensor_IN     TopLayer 61300211821      145.9230     61.9760      270      "Btb Conn, Rcpt, 2Pos, 1Row, 2.54Mm Rohs Compliant: Yes"            
+J1         473460001     TopLayer FP-473460001-MFG 164.5920     51.2720      0        "CONN RCPT USB2.0 MICRO B SMD R/A"                                  
+FB1        120R          TopLayer FB_0603          164.4650     59.9440      0        "Ferrite Bead SMD 0603"                                             
+D1         GREEN         TopLayer LED_0603_GREEN   159.7660     70.3580      0        "LED 0603 GREEN SMD"                                                
+C5         100n          TopLayer CAP_0603         151.7650     61.9760      180      "Capacitor SMD 0603 16V"                                            
+C4         22u           TopLayer CAP_0603         164.4650     69.9770      0        "Capacitor SMD 0603 16V"                                            
+C3         22u           TopLayer CAP_0603         158.2420     64.8970      270      "Capacitor SMD 0603 16V"                                            
+C2         2u2           TopLayer CAP_0603         166.4970     57.6580      180      "Capacitor SMD 0603 16V"                                            
+C1         2u2           TopLayer CAP_0603         162.5600     57.6580      0        "Capacitor SMD 0603 16V"                                            
